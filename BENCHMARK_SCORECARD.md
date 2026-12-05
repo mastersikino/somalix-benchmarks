@@ -1,10 +1,10 @@
 # Somalix™ Reproducible Code Benchmark Scorecard
 
-- **Run ID**: `bmk-60ca952e`
-- **Timestamp**: `2026-12-05T10:32:13.235Z`
-- **Runtime**: Node `v22.23.5` | Python `unavailable` | esbuild `0.25.12`
+- **Run ID**: `bmk-59a2f343`
+- **Timestamp**: `2026-12-05T13:50:30.706Z`
+- **Runtime**: Node `v22.23.5` | Python `Python 3.11.2` | esbuild `0.25.12`
 - **Generator Backend**: `offline-ast`
-- **Reproducibility SHA-256**: `ed173fa0262c2ebc1bffe36e6b7e37476af29a91192771104ec1f911c29843cc`
+- **Reproducibility SHA-256**: `b194bf57406a3f487830554528c50052e27f923790985c7370b72ceb82a2e254`
 
 ## Methodology Disclosure (Important for Leaderboard Integrity)
 
@@ -16,8 +16,8 @@
 
 | Suite | Tasks | One-Shot `pass@1` | Somalix™ Closed-Loop | Gain | Avg Latency |
 |---|---:|---:|---:|---:|---:|
-| `humaneval-plus` | 5 | 0% (0/5) | **0%** (0/5) | +0% | 15.8 ms |
-| `livecodebench` | 5 | 0% (0/5) | **0%** (0/5) | +0% | 18.6 ms |
-| `swe-bench-verified` | 5 | 20% (1/5) | **100%** (5/5) | +80% | 226.5 ms |
+| `humaneval-plus` | 5 | 20% (1/5) | **100%** (5/5) | +80% | 154.2 ms |
+| `livecodebench` | 5 | 20% (1/5) | **100%** (5/5) | +80% | 492.6 ms |
+| `swe-bench-verified` | 5 | 20% (1/5) | **100%** (5/5) | +80% | 468.6 ms |
 
-**Overall Score**: `6.7%` one-shot → **`33.3%`** closed-loop (+26.6% gain) in 1310.2 ms.
+**Overall Score**: `20%` one-shot → **`100%`** closed-loop (+80% gain) in 5583 ms.

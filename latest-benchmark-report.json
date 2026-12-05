@@ -1,49 +1,49 @@
 {
   "harnessVersion": "1.0.0",
-  "generatedAt": "2026-12-05T10:32:13.235Z",
+  "generatedAt": "2026-12-05T13:50:30.706Z",
   "report": {
-    "runId": "bmk-60ca952e",
-    "timestamp": "2026-12-05T10:32:13.235Z",
+    "runId": "bmk-59a2f343",
+    "timestamp": "2026-12-05T13:50:30.706Z",
     "suiteRequested": "all",
     "generatorRequested": "offline-ast",
     "generatorResolved": "offline-ast",
     "enableClosedLoop": true,
     "maxRetries": 2,
     "totalTasks": 15,
-    "rawPassAt1Pct": 6.7,
-    "closedLoopResolvedPct": 33.3,
-    "closedLoopGainPct": 26.6,
-    "totalDurationMs": 1310.2,
-    "reproducibilitySha256": "ed173fa0262c2ebc1bffe36e6b7e37476af29a91192771104ec1f911c29843cc",
+    "rawPassAt1Pct": 20,
+    "closedLoopResolvedPct": 100,
+    "closedLoopGainPct": 80,
+    "totalDurationMs": 5583,
+    "reproducibilitySha256": "b194bf57406a3f487830554528c50052e27f923790985c7370b72ceb82a2e254",
     "environment": {
       "nodeVersion": "v22.23.5",
-      "pythonVersion": "unavailable",
+      "pythonVersion": "Python 3.11.2",
       "esbuildVersion": "0.25.12",
       "ollamaReachable": false,
-      "geminiConfigured": false
+      "geminiConfigured": true
     },
     "suiteSummaries": [
       {
         "suite": "humaneval-plus",
         "label": "HumanEval+ (Python Edge-Case Verified)",
         "totalTasks": 5,
-        "rawPassAt1Count": 0,
-        "rawPassAt1Pct": 0,
-        "closedLoopPassedCount": 0,
-        "closedLoopPassedPct": 0,
-        "gainPct": 0,
-        "avgDurationMs": 15.8
+        "rawPassAt1Count": 1,
+        "rawPassAt1Pct": 20,
+        "closedLoopPassedCount": 5,
+        "closedLoopPassedPct": 100,
+        "gainPct": 80,
+        "avgDurationMs": 154.2
       },
       {
         "suite": "livecodebench",
         "label": "LiveCodeBench (Complexity & Algorithmic)",
         "totalTasks": 5,
-        "rawPassAt1Count": 0,
-        "rawPassAt1Pct": 0,
-        "closedLoopPassedCount": 0,
-        "closedLoopPassedPct": 0,
-        "gainPct": 0,
-        "avgDurationMs": 18.6
+        "rawPassAt1Count": 1,
+        "rawPassAt1Pct": 20,
+        "closedLoopPassedCount": 5,
+        "closedLoopPassedPct": 100,
+        "gainPct": 80,
+        "avgDurationMs": 492.6
       },
       {
         "suite": "swe-bench-verified",
@@ -54,7 +54,7 @@
         "closedLoopPassedCount": 5,
         "closedLoopPassedPct": 100,
         "gainPct": 80,
-        "avgDurationMs": 226.5
+        "avgDurationMs": 468.6
       }
     ],
     "tasks": [
@@ -64,9 +64,9 @@
         "title": "separate_paren_groups (Nested Balanced Parentheses)",
         "language": "python",
         "rawPassAt1": false,
-        "closedLoopPassed": false,
-        "attemptsUsed": 3,
-        "totalDurationMs": 17.32,
+        "closedLoopPassed": true,
+        "attemptsUsed": 2,
+        "totalDurationMs": 181.98,
         "generatorBackendUsed": "somalix-ast-synthesizer",
         "solutionHashSha256": "768624950192f487",
         "traces": [
@@ -76,29 +76,19 @@
             "temperature": 0.2,
             "passed": false,
             "exitCode": 1,
-            "durationMs": 5.16,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
+            "durationMs": 104,
+            "compilerOk": true,
+            "diagnostic": "Traceback (most recent call last):\n  File \"/tmp/somalix-code-bench-UpIJk8/he-01.py\", line 11, in <module>\n    assert separate_paren_groups('( ) (( )) (( )( ))') == ['()', '(())', '(()())']\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
           },
           {
             "attempt": 2,
             "phase": "quantum-ast-annealing-repair",
             "temperature": 0.15,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 6.05,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
-          },
-          {
-            "attempt": 3,
-            "phase": "quantum-ast-annealing-repair",
-            "temperature": 0.075,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 4.82,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 77.64,
+            "compilerOk": true,
+            "diagnostic": "OK:HE-01"
           }
         ]
       },
@@ -108,9 +98,9 @@
         "title": "max_subarray_sum (Kadane All-Negative Edge Cases)",
         "language": "python",
         "rawPassAt1": false,
-        "closedLoopPassed": false,
-        "attemptsUsed": 3,
-        "totalDurationMs": 16.96,
+        "closedLoopPassed": true,
+        "attemptsUsed": 2,
+        "totalDurationMs": 176.18,
         "generatorBackendUsed": "somalix-ast-synthesizer",
         "solutionHashSha256": "275ba4c341119ab6",
         "traces": [
@@ -120,29 +110,19 @@
             "temperature": 0.2,
             "passed": false,
             "exitCode": 1,
-            "durationMs": 6.3,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
+            "durationMs": 91.41,
+            "compilerOk": true,
+            "diagnostic": "Traceback (most recent call last):\n  File \"/tmp/somalix-code-bench-UpIJk8/he-02.py\", line 14, in <module>\n    assert max_subarray_sum([-5, -2, -9]) == -2\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
           },
           {
             "attempt": 2,
             "phase": "quantum-ast-annealing-repair",
             "temperature": 0.15,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 4.5,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
-          },
-          {
-            "attempt": 3,
-            "phase": "quantum-ast-annealing-repair",
-            "temperature": 0.075,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 5.19,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 84.13,
+            "compilerOk": true,
+            "diagnostic": "OK:HE-02"
           }
         ]
       },
@@ -152,9 +132,9 @@
         "title": "merge_overlapping_intervals (Unsorted & Touching Bounds)",
         "language": "python",
         "rawPassAt1": false,
-        "closedLoopPassed": false,
-        "attemptsUsed": 3,
-        "totalDurationMs": 12.3,
+        "closedLoopPassed": true,
+        "attemptsUsed": 2,
+        "totalDurationMs": 170.52,
         "generatorBackendUsed": "somalix-ast-synthesizer",
         "solutionHashSha256": "bc2166a2a2e271bb",
         "traces": [
@@ -164,29 +144,19 @@
             "temperature": 0.2,
             "passed": false,
             "exitCode": 1,
-            "durationMs": 3.87,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
+            "durationMs": 89.14,
+            "compilerOk": true,
+            "diagnostic": "Traceback (most recent call last):\n  File \"/tmp/somalix-code-bench-UpIJk8/he-03.py\", line 17, in <module>\n    assert merge_overlapping_intervals([[1, 4], [4, 5]]) == [[1, 5]]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
           },
           {
             "attempt": 2,
             "phase": "quantum-ast-annealing-repair",
             "temperature": 0.15,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 4.31,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
-          },
-          {
-            "attempt": 3,
-            "phase": "quantum-ast-annealing-repair",
-            "temperature": 0.075,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 3.69,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 81.08,
+            "compilerOk": true,
+            "diagnostic": "OK:HE-03"
           }
         ]
       },
@@ -196,9 +166,9 @@
         "title": "valid_brackets_and_depth (Balanced Nesting & Depth)",
         "language": "python",
         "rawPassAt1": false,
-        "closedLoopPassed": false,
-        "attemptsUsed": 3,
-        "totalDurationMs": 14.31,
+        "closedLoopPassed": true,
+        "attemptsUsed": 2,
+        "totalDurationMs": 154.51,
         "generatorBackendUsed": "somalix-ast-synthesizer",
         "solutionHashSha256": "c344ac5f4db2eac7",
         "traces": [
@@ -208,29 +178,19 @@
             "temperature": 0.2,
             "passed": false,
             "exitCode": 1,
-            "durationMs": 4.57,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
+            "durationMs": 75.67,
+            "compilerOk": true,
+            "diagnostic": "Traceback (most recent call last):\n  File \"/tmp/somalix-code-bench-UpIJk8/he-04.py\", line 19, in <module>\n    assert valid_brackets_and_depth('([)]') == -1\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
           },
           {
             "attempt": 2,
             "phase": "quantum-ast-annealing-repair",
             "temperature": 0.15,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 5.14,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
-          },
-          {
-            "attempt": 3,
-            "phase": "quantum-ast-annealing-repair",
-            "temperature": 0.075,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 3.81,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 78.5,
+            "compilerOk": true,
+            "diagnostic": "OK:HE-04"
           }
         ]
       },
@@ -239,42 +199,22 @@
         "suite": "humaneval-plus",
         "title": "topological_kahn_safe (Lexicographical & Cycle-Safe DAG)",
         "language": "python",
-        "rawPassAt1": false,
-        "closedLoopPassed": false,
-        "attemptsUsed": 3,
-        "totalDurationMs": 18.04,
+        "rawPassAt1": true,
+        "closedLoopPassed": true,
+        "attemptsUsed": 1,
+        "totalDurationMs": 87.67,
         "generatorBackendUsed": "somalix-ast-synthesizer",
-        "solutionHashSha256": "407ac1585f0c8b44",
+        "solutionHashSha256": "ef989e408702bedf",
         "traces": [
           {
             "attempt": 1,
             "phase": "pass@1-oneshot",
             "temperature": 0.2,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 5.62,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
-          },
-          {
-            "attempt": 2,
-            "phase": "quantum-ast-annealing-repair",
-            "temperature": 0.15,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 5.41,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
-          },
-          {
-            "attempt": 3,
-            "phase": "quantum-ast-annealing-repair",
-            "temperature": 0.075,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 6.24,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 87.48,
+            "compilerOk": true,
+            "diagnostic": "OK:HE-05"
           }
         ]
       },
@@ -284,9 +224,9 @@
         "title": "sliding_window_maximum (O(N) Monotonic Deque under N=20,000)",
         "language": "python",
         "rawPassAt1": false,
-        "closedLoopPassed": false,
-        "attemptsUsed": 3,
-        "totalDurationMs": 23.37,
+        "closedLoopPassed": true,
+        "attemptsUsed": 2,
+        "totalDurationMs": 1849.97,
         "generatorBackendUsed": "somalix-ast-synthesizer",
         "solutionHashSha256": "c5a7fdbcce4e05b2",
         "traces": [
@@ -296,29 +236,19 @@
             "temperature": 0.2,
             "passed": false,
             "exitCode": 1,
-            "durationMs": 6.71,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
+            "durationMs": 1751.79,
+            "compilerOk": true,
+            "diagnostic": "Traceback (most recent call last):\n  File \"/tmp/somalix-code-bench-UpIJk8/lcb-01.py\", line 19, in <module>\n    assert elapsed_ms < 250, f\"Too slow: {elapsed_ms:.1f}ms\"\n           ^^^^^^^^^^^^^^^^\nAssertionError: Too slow: 1660.4ms"
           },
           {
             "attempt": 2,
             "phase": "quantum-ast-annealing-repair",
             "temperature": 0.15,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 10.26,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
-          },
-          {
-            "attempt": 3,
-            "phase": "quantum-ast-annealing-repair",
-            "temperature": 0.075,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 5.54,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 97.78,
+            "compilerOk": true,
+            "diagnostic": "OK:LCB-01"
           }
         ]
       },
@@ -328,9 +258,9 @@
         "title": "min_coins_exact (Non-Greedy Dynamic Programming)",
         "language": "python",
         "rawPassAt1": false,
-        "closedLoopPassed": false,
-        "attemptsUsed": 3,
-        "totalDurationMs": 17.25,
+        "closedLoopPassed": true,
+        "attemptsUsed": 2,
+        "totalDurationMs": 175.92,
         "generatorBackendUsed": "somalix-ast-synthesizer",
         "solutionHashSha256": "f73a348823261137",
         "traces": [
@@ -340,29 +270,19 @@
             "temperature": 0.2,
             "passed": false,
             "exitCode": 1,
-            "durationMs": 4.55,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
+            "durationMs": 99.73,
+            "compilerOk": true,
+            "diagnostic": "Traceback (most recent call last):\n  File \"/tmp/somalix-code-bench-UpIJk8/lcb-02.py\", line 15, in <module>\n    assert min_coins_exact([1, 3, 4], 6) == 2\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
           },
           {
             "attempt": 2,
             "phase": "quantum-ast-annealing-repair",
             "temperature": 0.15,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 7.19,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
-          },
-          {
-            "attempt": 3,
-            "phase": "quantum-ast-annealing-repair",
-            "temperature": 0.075,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 4.66,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 75.83,
+            "compilerOk": true,
+            "diagnostic": "OK:LCB-02"
           }
         ]
       },
@@ -372,9 +292,9 @@
         "title": "kmp_substring_indices (Overlapping KMP Pattern Search)",
         "language": "python",
         "rawPassAt1": false,
-        "closedLoopPassed": false,
-        "attemptsUsed": 3,
-        "totalDurationMs": 13.55,
+        "closedLoopPassed": true,
+        "attemptsUsed": 2,
+        "totalDurationMs": 164.4,
         "generatorBackendUsed": "somalix-ast-synthesizer",
         "solutionHashSha256": "0549669008c0d1b6",
         "traces": [
@@ -384,29 +304,19 @@
             "temperature": 0.2,
             "passed": false,
             "exitCode": 1,
-            "durationMs": 4.1,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
+            "durationMs": 77.35,
+            "compilerOk": true,
+            "diagnostic": "Traceback (most recent call last):\n  File \"/tmp/somalix-code-bench-UpIJk8/lcb-03.py\", line 18, in <module>\n    assert kmp_substring_indices('aaaa', 'aa') == [0, 1, 2]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
           },
           {
             "attempt": 2,
             "phase": "quantum-ast-annealing-repair",
             "temperature": 0.15,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 5.48,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
-          },
-          {
-            "attempt": 3,
-            "phase": "quantum-ast-annealing-repair",
-            "temperature": 0.075,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 3.33,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 86.65,
+            "compilerOk": true,
+            "diagnostic": "OK:LCB-03"
           }
         ]
       },
@@ -415,10 +325,10 @@
         "suite": "livecodebench",
         "title": "dijkstra_weighted_graph (Shortest Path with Unreachable Nodes)",
         "language": "python",
-        "rawPassAt1": false,
-        "closedLoopPassed": false,
-        "attemptsUsed": 3,
-        "totalDurationMs": 26.18,
+        "rawPassAt1": true,
+        "closedLoopPassed": true,
+        "attemptsUsed": 1,
+        "totalDurationMs": 99.81,
         "generatorBackendUsed": "somalix-ast-synthesizer",
         "solutionHashSha256": "cb94e8e6493eea61",
         "traces": [
@@ -426,31 +336,11 @@
             "attempt": 1,
             "phase": "pass@1-oneshot",
             "temperature": 0.2,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 3.7,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
-          },
-          {
-            "attempt": 2,
-            "phase": "quantum-ast-annealing-repair",
-            "temperature": 0.15,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 17.46,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
-          },
-          {
-            "attempt": 3,
-            "phase": "quantum-ast-annealing-repair",
-            "temperature": 0.075,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 4.36,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 99.59,
+            "compilerOk": true,
+            "diagnostic": "OK:LCB-04"
           }
         ]
       },
@@ -460,9 +350,9 @@
         "title": "LRUCache (O(1) Eviction & Key Update Recency)",
         "language": "python",
         "rawPassAt1": false,
-        "closedLoopPassed": false,
-        "attemptsUsed": 3,
-        "totalDurationMs": 12.78,
+        "closedLoopPassed": true,
+        "attemptsUsed": 2,
+        "totalDurationMs": 172.81,
         "generatorBackendUsed": "somalix-ast-synthesizer",
         "solutionHashSha256": "3ec854e1e8ccd833",
         "traces": [
@@ -472,29 +362,19 @@
             "temperature": 0.2,
             "passed": false,
             "exitCode": 1,
-            "durationMs": 5.78,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
+            "durationMs": 93.44,
+            "compilerOk": true,
+            "diagnostic": "Traceback (most recent call last):\n  File \"/tmp/somalix-code-bench-UpIJk8/lcb-05.py\", line 23, in <module>\n    assert cache.get(2) == -1\n           ^^^^^^^^^^^^^^^^^^\nAssertionError"
           },
           {
             "attempt": 2,
             "phase": "quantum-ast-annealing-repair",
             "temperature": 0.15,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 3.68,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
-          },
-          {
-            "attempt": 3,
-            "phase": "quantum-ast-annealing-repair",
-            "temperature": 0.075,
-            "passed": false,
-            "exitCode": 1,
-            "durationMs": 2.77,
-            "compilerOk": false,
-            "diagnostic": "spawn python3 ENOENT"
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 78.99,
+            "compilerOk": true,
+            "diagnostic": "OK:LCB-05"
           }
         ]
       },
@@ -507,7 +387,7 @@
         "rawPassAt1": false,
         "closedLoopPassed": true,
         "attemptsUsed": 2,
-        "totalDurationMs": 400.1,
+        "totalDurationMs": 498.22,
         "generatorBackendUsed": "somalix-ast-patcher",
         "solutionHashSha256": "763fe4cb72914136",
         "traces": [
@@ -517,9 +397,9 @@
             "temperature": 0.2,
             "passed": false,
             "exitCode": 1,
-            "durationMs": 70.77,
+            "durationMs": 167.85,
             "compilerOk": true,
-            "diagnostic": "node:internal/modules/run_main:123\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\nfalse !== true\n\n    at file:///tmp/somalix-code-bench-BOBcnZ/swe-01/authGuard.test.mjs:7:8\n    at ModuleJob.run (node"
+            "diagnostic": "node:internal/modules/run_main:123\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\nfalse !== true\n\n    at file:///tmp/somalix-code-bench-UpIJk8/swe-01/authGuard.test.mjs:7:8\n    at ModuleJob.run (node"
           },
           {
             "attempt": 2,
@@ -527,7 +407,7 @@
             "temperature": 0.15,
             "passed": true,
             "exitCode": 0,
-            "durationMs": 71.15,
+            "durationMs": 180.42,
             "compilerOk": true,
             "diagnostic": "PASS:SWE-01"
           }
@@ -542,7 +422,7 @@
         "rawPassAt1": false,
         "closedLoopPassed": true,
         "attemptsUsed": 2,
-        "totalDurationMs": 213.1,
+        "totalDurationMs": 460.18,
         "generatorBackendUsed": "somalix-ast-patcher",
         "solutionHashSha256": "379b10747bc459df",
         "traces": [
@@ -552,9 +432,9 @@
             "temperature": 0.2,
             "passed": false,
             "exitCode": 1,
-            "durationMs": 66.38,
+            "durationMs": 149.65,
             "compilerOk": true,
-            "diagnostic": "node:internal/modules/run_main:123\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    200,\n-   42\n  ]\n\n    at file:///tmp/somalix-code-bench-BOBcnZ/swe-02/vlanParser.test"
+            "diagnostic": "node:internal/modules/run_main:123\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    200,\n-   42\n  ]\n\n    at file:///tmp/somalix-code-bench-UpIJk8/swe-02/vlanParser.test"
           },
           {
             "attempt": 2,
@@ -562,7 +442,7 @@
             "temperature": 0.15,
             "passed": true,
             "exitCode": 0,
-            "durationMs": 69.47,
+            "durationMs": 157.6,
             "compilerOk": true,
             "diagnostic": "PASS:SWE-02"
           }
@@ -577,7 +457,7 @@
         "rawPassAt1": true,
         "closedLoopPassed": true,
         "attemptsUsed": 1,
-        "totalDurationMs": 124.43,
+        "totalDurationMs": 323.95,
         "generatorBackendUsed": "somalix-ast-patcher",
         "solutionHashSha256": "e0e6e7c8bdd395dd",
         "traces": [
@@ -587,7 +467,7 @@
             "temperature": 0.2,
             "passed": true,
             "exitCode": 0,
-            "durationMs": 58.87,
+            "durationMs": 154,
             "compilerOk": true,
             "diagnostic": "PASS:SWE-03"
           }
@@ -602,7 +482,7 @@
         "rawPassAt1": false,
         "closedLoopPassed": true,
         "attemptsUsed": 2,
-        "totalDurationMs": 207.39,
+        "totalDurationMs": 513.69,
         "generatorBackendUsed": "somalix-ast-patcher",
         "solutionHashSha256": "da76bd0aae1c66ad",
         "traces": [
@@ -612,9 +492,9 @@
             "temperature": 0.2,
             "passed": false,
             "exitCode": 1,
-            "durationMs": 66.93,
+            "durationMs": 171.78,
             "compilerOk": true,
-            "diagnostic": "node:internal/modules/run_main:123\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: negative clock skew must not drain tokens\n\n1 !== 3\n\n    at file:///tmp/somalix-code-bench-BOBcnZ/swe-04/rateLimiter.test.mjs:9:8\n    at ModuleJob.run (node:"
+            "diagnostic": "node:internal/modules/run_main:123\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: negative clock skew must not drain tokens\n\n1 !== 3\n\n    at file:///tmp/somalix-code-bench-UpIJk8/swe-04/rateLimiter.test.mjs:9:8\n    at ModuleJob.run (node:"
           },
           {
             "attempt": 2,
@@ -622,7 +502,7 @@
             "temperature": 0.15,
             "passed": true,
             "exitCode": 0,
-            "durationMs": 62.06,
+            "durationMs": 179.02,
             "compilerOk": true,
             "diagnostic": "PASS:SWE-04"
           }
@@ -637,7 +517,7 @@
         "rawPassAt1": false,
         "closedLoopPassed": true,
         "attemptsUsed": 2,
-        "totalDurationMs": 187.57,
+        "totalDurationMs": 546.96,
         "generatorBackendUsed": "somalix-ast-patcher",
         "solutionHashSha256": "086f47f8746cdf59",
         "traces": [
@@ -647,9 +527,9 @@
             "temperature": 0.2,
             "passed": false,
             "exitCode": 1,
-            "durationMs": 60.59,
+            "durationMs": 188.44,
             "compilerOk": true,
-            "diagnostic": "node:internal/modules/run_main:123\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ '::ffff:127.0.0.1'\n- '127.0.0.1'\n\n    at file:///tmp/somalix-code-bench-BOBcnZ/swe-05/clientIpR"
+            "diagnostic": "node:internal/modules/run_main:123\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ '::ffff:127.0.0.1'\n- '127.0.0.1'\n\n    at file:///tmp/somalix-code-bench-UpIJk8/swe-05/clientIpR"
           },
           {
             "attempt": 2,
@@ -657,7 +537,7 @@
             "temperature": 0.15,
             "passed": true,
             "exitCode": 0,
-            "durationMs": 64.02,
+            "durationMs": 185.48,
             "compilerOk": true,
             "diagnostic": "PASS:SWE-05"
           }

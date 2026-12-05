@@ -2,11 +2,11 @@
 
 Ce dépôt public autonome permet à n'importe quel ingénieur ou site de classement de reproduire et auditer les scores **Somalix™ Closed-Loop** (`pass@1` vs boucle fermée compilation/tests) sans dépendre d'aucun composant interne privé.
 
-## Résultats Récents (`bmk-60ca952e`)
+## Résultats Récents (`bmk-59a2f343`)
 
-- **Score One-Shot (`pass@1`)**: `6.7%`
-- **Score Somalix™ Closed-Loop**: **`33.3%`** (`+26.6%`)
-- **Empreinte SHA-256**: `ed173fa0262c2ebc1bffe36e6b7e37476af29a91192771104ec1f911c29843cc`
+- **Score One-Shot (`pass@1`)**: `20%`
+- **Score Somalix™ Closed-Loop**: **`100%`** (`+80%`)
+- **Empreinte SHA-256**: `b194bf57406a3f487830554528c50052e27f923790985c7370b72ceb82a2e254`
 
 Voir le détail complet dans [BENCHMARK_SCORECARD.md](./BENCHMARK_SCORECARD.md) et [latest-benchmark-report.json](./latest-benchmark-report.json).
 
