@@ -14,7 +14,7 @@ function parseArgs(argv) {
     maxRetries: 2,
     baseUrl: (process.env.OPENAI_BASE_URL || 'https://cogninet.ca/api/somalix/v1').replace(/\/+$/, ''),
     apiKey: process.env.OPENAI_API_KEY || process.env.SOMALIX_API_KEY || '',
-    model: process.env.SOMALIX_MODEL || 'somalix-local-7b',
+    model: process.env.SOMALIX_MODEL || 'ministral-3:3b',
     outFile: 'results-openai-run.json',
   };
   for (let i = 0; i < argv.length; i++) {
