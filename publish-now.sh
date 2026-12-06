@@ -6,7 +6,7 @@ set -euo pipefail
 # ==============================================================================
 
 export OPENAI_BASE_URL="${OPENAI_BASE_URL:-https://cogninet.ca/api/somalix/v1}"
-export SOMALIX_MODEL="${SOMALIX_MODEL:-somalix-local-7b}"
+export SOMALIX_MODEL="${SOMALIX_MODEL:-ministral-3:3b}"
 
 if [ -z "${SOMALIX_API_KEY:-}" ] && [ -z "${OPENAI_API_KEY:-}" ]; then
   read -r -s -p "Collez votre jeton temporaire Somalix (invisible à l'écran) : " INPUT_KEY
@@ -42,7 +42,7 @@ if [ -n "${GITHUB_REPO_URL:-}" ]; then
   echo "✅ Dépôt poussé sur ${GITHUB_REPO_URL}"
 else
   echo "▶ Pour pousser sur GitHub, exécutez :"
-  echo "  git remote add origin https://github.com/<VOTRE_COMPTE>/somalix-benchmarks.git && git push -u origin main"
+  echo "  git remote add origin https://github.com/<VOTRE_COMPTE>/somalixcore-benchmarks.git && git push -u origin main"
 fi
 
 echo ""
