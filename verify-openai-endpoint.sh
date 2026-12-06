@@ -16,7 +16,7 @@ if [ -n "${SOMALIX_API_KEY:-}" ] || [ -n "${OPENAI_API_KEY:-}" ]; then
   curl -fsS -X POST "${BASE_URL}/chat/completions" \
     -H "Content-Type: application/json" \
     -H "Authorization: Bearer ${KEY}" \
-    -d '{"model":"'"${SOMALIX_MODEL:-somalix-local-7b}"'","stream":false,"messages":[{"role":"user","content":"Reply with OK"}]}' && echo ""
+    -d '{"model":"'"${SOMALIX_MODEL:-ministral-3:3b}"'","stream":false,"messages":[{"role":"user","content":"Reply with OK"}]}' && echo ""
 else
-  echo "[3/3] Astuce: export SOMALIX_API_KEY='VOTRE_JETON_30J' puis relancez pour tester /chat/completions."
+  echo "[3/3] Astuce: export SOMALIX_API_KEY='VOTRE_JETON_TEMPORAIRE' puis relancez pour tester /chat/completions."
 fi
