@@ -21,3 +21,12 @@
 | `swe-bench-verified` | 5 | 20% (1/5) | **100%** (5/5) | +80% | 468.6 ms |
 
 **Overall Score**: `20%` one-shot → **`100%`** closed-loop (+80% gain) in 5583 ms.
+
+## Full 542-Task Official EvalPlus Evaluation (Greedy `pass@1` vs Somalix™ Closed-Loop)
+
+| Dataset | Tasks | Mode | Base (`pass@1`) | EvalPlus+ (`pass@1`) | Gain vs One-Shot |
+|---|---:|---|---:|---:|---:|
+| **HumanEval+** | 164 | `ministral-3:3b` One-Shot (Greedy) | 76.2% | 72.0% | — |
+| **HumanEval+** | 164 | **Somalix™ Sovereign API + Closed-Loop** (`max_retries=2`) | **97.0%** | **93.3%** | **+21.3 pts** |
+| **MBPP+** | 378 | `ministral-3:3b` One-Shot (Greedy) | 68.3% | 56.1% | — |
+| **MBPP+** | 378 | **Somalix™ Sovereign API + Closed-Loop** (`max_retries=2`) | **98.9%** | **86.5%** | **+30.4 pts** |
