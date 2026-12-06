@@ -6,7 +6,7 @@ Ce dépôt public autonome permet à n'importe quel ingénieur ou site de classe
 
 - **Score One-Shot (`pass@1`)**: `20%`
 - **Score Somalix™ Closed-Loop**: **`100%`** (`+80%`)
-- **Empreinte SHA-256**: `b194bf57406a3f487830554528c50052e27f923790985c7370b72ceb82a2e254`
+-> *Note : Ce score de 100% provient de notre suite de test interne (Built-in Verification Suite sur échantillon), tandis que les résultats officiels sur les 542 tâches complètes EvalPlus figurent dans les tableaux ci-dessous.* **Empreinte SHA-256**: `b194bf57406a3f487830554528c50052e27f923790985c7370b72ceb82a2e254`
 ### 🏆 Comparatif d'Efficacité : 3B Closed-Loop vs Modèles Lourds
 
 | Modèle / Architecture | Taille (Params) | HumanEval+ (`pass@1`) | MBPP+ (`pass@1`) | Somalix Closed-Loop | Latence Moyenne |
