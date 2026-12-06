@@ -7,12 +7,12 @@ set -euo pipefail
 # ==============================================================================
 
 BASE_URL="${OPENAI_BASE_URL:-https://cogninet.ca/api/somalix/v1}"
-MODEL_NAME="${SOMALIX_MODEL:-somalix-local-7b}"
+MODEL_NAME="${SOMALIX_MODEL:-ministral-3:3b}"
 DATASET="${EVALPLUS_DATASET:-humaneval}"
 
 if [ -z "${SOMALIX_API_KEY:-}" ] && [ -z "${OPENAI_API_KEY:-}" ]; then
-  echo "ERREUR: Définissez d'abord votre jeton éphémère 30 jours généré dans l'Admin :"
-  echo "  export SOMALIX_API_KEY='VOTRE_JETON_COG_EPH'"
+  echo "ERREUR: Définissez d'abord votre jeton temporaire (ex: essai public 1h ou jeton 30j) :"
+  echo "  export SOMALIX_API_KEY='VOTRE_JETON_TEMPORAIRE'"
   exit 1
 fi
 
@@ -29,4 +29,4 @@ evalplus.evaluate \
   --backend openai \
   --greedy
 
-echo "[3/3] Terminé ! Récupérez le fichier eval_results/${DATASET}/*.jsonl généré pour ouvrir votre PR sur github.com/evalplus/evalplus.github.io"
+echo "[3/3] Terminé ! Récupérez le fichier evalplus_results/${DATASET}/*.jsonl généré pour ouvrir votre PR sur github.com/evalplus/evalplus"
