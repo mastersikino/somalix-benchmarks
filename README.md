@@ -10,7 +10,14 @@ Ce dépôt public autonome permet à n'importe quel ingénieur ou site de classe
 
 Voir le détail complet dans [BENCHMARK_SCORECARD.md](./BENCHMARK_SCORECARD.md) et [latest-benchmark-report.json](./latest-benchmark-report.json).
 
----
+---### 📊 Résultats Officiels Certifiés (542 Tâches EvalPlus)
+
+| Benchmark Suite | Total Tasks | Base Score (Pass@1) | EvalPlus Score (Pass@1) | État / Exécution |
+| :--- | :---: | :---: | :---: | :---: |
+| **HumanEval+** | 164 | **76.2%** | **72.0%** | [Voir les .jsonl](evalplus_results/humaneval/) |
+| **MBPP+** | 378 | **68.3%** | **56.1%** | [Voir les .jsonl](evalplus_results/mbpp/) |
+
+> *Note : Évaluation réalisée en mode greedy (`temperature=0.0`) via le moteur EvalPlus officiel sur `ministral-3:3b`.*
 
 ## Démarrage Rapide Plug & Play (1 Commande)
 
