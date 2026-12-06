@@ -16,7 +16,7 @@ Ce dépôt public autonome permet à n'importe quel ingénieur ou site de classe
 | Modèles concurrents 7B/13B | 7B - 13B | ~65-75% | ~50-60% | Variable | 1.5s - 3s |
 
 *Voir le détail complet des exécutions certifiées dans [BENCHMARK_SCORECARD.md](BENCHMARK_SCORECARD.md) et [latest-benchmark-report.json](latest-benchmark-report.json).*
-Voir le détail complet dans [BENCHMARK_SCORECARD.md](./BENCHMARK_SCORECARD.md) et [latest-benchmark-report.json](./latest-benchmark-report.json).
+
 
  📊 Résultats Officiels Certifiés (542 Tâches EvalPlus)
 
